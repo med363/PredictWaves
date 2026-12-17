@@ -1,0 +1,1 @@
+{ "expo": { "name": "SeaSafe", "slug": "seasafe", "scheme": "seasafe", "version": "1.0.0", "orientation": "portrait", "userInterfaceStyle": "light", "plugins": ["expo-router"], "ios": { "supportsTablet": true }, "android": { "package": "com.seasafe.app" } } }
